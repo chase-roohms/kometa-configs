@@ -1580,14 +1580,14 @@ metadata:
     label_title: "Devils' Crest"
     sort_title: "Devils' Crest"
     release_year: '2026'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/764225
     tpdb_search: "https://theposterdb.com/search?term=Devils'+Crest&section=shows"
+    audio_language: ja-JP
     genre.sync:
-      - Animation
       - Anime
     seasons:
       1:
-        url_poster: ''
+        url_poster: https://theposterdb.com/api/assets/764226
   452595:
     label_title: 'Dexter: Resurrection'
     sort_title: 'Dexter: Resurrection'
