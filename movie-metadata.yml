@@ -13001,6 +13001,14 @@ metadata:
     studio: A24
     genre.sync:
       - Drama
+  1255833:
+    label_title: Whalefall
+    sort_title: Whalefall
+    release_year: '2026'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=Whalefall&section=movies
+    genre.sync:
+      - Thriller
   8357:
     label_title: 'What the #$*! Do We (K)now!?'
     sort_title: What the Bleep 1
