@@ -13005,7 +13005,7 @@ metadata:
     label_title: Whalefall
     sort_title: Whalefall
     release_year: '2026'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/735342
     tpdb_search: https://theposterdb.com/search?term=Whalefall&section=movies
     genre.sync:
       - Thriller
