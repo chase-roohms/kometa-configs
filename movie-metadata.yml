@@ -11583,6 +11583,15 @@ metadata:
     tpdb_search: https://theposterdb.com/search?term=Stream&section=movies
     genre.sync:
       - Horror
+  1153576:
+    label_title: Street Fighter
+    sort_title: Street Fighter
+    release_year: '2026'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=Street+Fighter&section=movies
+    genre.sync:
+      - Action
+      - Fantasy
   395993:
     label_title: Stronger
     sort_title: Stronger
