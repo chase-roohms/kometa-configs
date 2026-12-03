@@ -52,6 +52,7 @@ url_poster_mappings:
     url_poster_726871: https://theposterdb.com/api/assets/478768  # Dune
     url_poster_178117: https://theposterdb.com/api/assets/532997  # Emporer's New Groove (Animated)
     url_poster_523855: https://theposterdb.com/api/assets/131877  # Equalizer
+    url_poster_1960: https://theposterdb.com/api/assets/742081    # Evil Dead
     url_poster_126125: https://theposterdb.com/api/assets/549244  # Expendables
     url_poster_1363124: https://theposterdb.com/api/assets/690011 # Family Plan
     url_poster_435259: https://theposterdb.com/api/assets/217952  # Fantastic Beasts
@@ -401,24 +402,21 @@ shared_collection_files:
     collection_order: release
     <<: *universe_posters
 
-- &franchise_collection
+- &movie_franchise_collection
   default: franchise
-  template_variables:
+  template_variables: &franchise_variables
     # Periodically enable and disable to refresh keys
     # Takes a long time to process so leaving disabled unless needed again
     #item_radarr_tag: franchise,<<key>>
     #item_sonarr_tag: franchise,<<key>>
     append_data:
-      "76479": The Boys
+      # Build the same collection even if Plex has only reboot-era films.
+      "1960": Evil Dead
     append_addons:
+      1960:           # Evil Dead
+        - 1826734         # Evil Dead (Reboot)
       535313:         # Godzilla (MonsterVerse)
         - 1539140         # Godzilla x Kong
-      76479:          # The Boys
-        - 205715          # Gen V
-        - 152483          # The Boys Presents: Diabolical
-    # Keep the Plex title stable if TMDB renames the reboot collection again.
-    key_name_override:
-      "1826734": Evil Dead (Reboot)
     movie_422837:   # Blade Runner
       - 475946          # Blackout 2022
       - 473072          # 2036 Nexus Dawn
@@ -534,7 +532,7 @@ libraries:
       - *imdb_collection
       - *studio_collection
       - *universe_collection
-      - *franchise_collection
+      - *movie_franchise_collection
     operations: *operation_settings
   TV Shows:
     remove_overlays: true
@@ -552,7 +550,15 @@ libraries:
       - *imdb_collection
       - *studio_collection
       - *universe_collection
-      - *franchise_collection
+      - default: franchise
+        template_variables:
+          <<: *franchise_variables
+          append_data:
+            "76479": The Boys
+          append_addons:
+            76479:
+              - 205715    # Gen V
+              - 152483    # The Boys Presents: Diabolical
     operations: *operation_settings
 
 settings:
