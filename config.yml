@@ -387,9 +387,6 @@ shared_collection_files:
     # Takes a long time to process so leaving disabled unless needed again
     #item_radarr_tag: universe,<<key>>
     #item_sonarr_tag: universe,<<key>>
-    title_override:
-      dcu: "Gunn's DC Universe"
-    delete_collections_named_dcu: DC Universe
     exclude:
       - marvel       # In Association with Marvel, just don't want it
       - trek         # Star Trek, just don't want it
