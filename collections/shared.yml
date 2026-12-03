@@ -12,8 +12,7 @@ collections:
     template:
       name: IMDB
       imdb_list_id: ls4112885374
-      summary: Godzilla's feature films, from Toho's 1954 original through the Japanese and American series.
-    run_definition: movie
+      summary: "Godzilla's feature films, from Toho's 1954 original through the Japanese and American series."
     sort_title: '!040_Godzilla Universe'
     collection_order: release
   Trainwreck:
