@@ -245,9 +245,9 @@ url_poster_mappings:
   universe_posters: &universe_posters
     url_poster_avp: https://i.imgur.com/RpEVeN1.png
     url_poster_conjuring: https://i.imgur.com/1xfs7Kl.png
-    url_poster_dcu: https://i.imgur.com/X70FPCF.png
+    url_poster_dceu: https://i.imgur.com/X70FPCF.png
+    url_poster_dcu: https://i.imgur.com/tyPGTLT.png
     url_poster_fast: https://i.imgur.com/JQpMkTu.png
-    url_poster_gunn_dcu: https://i.imgur.com/tyPGTLT.png
     url_poster_mcu: https://i.imgur.com/f8b6jpK.png
     url_poster_middle: https://i.imgur.com/ZPNbTt3.png
     url_poster_monster: https://i.imgur.com/GU6LAfr.png
@@ -386,9 +386,9 @@ shared_collection_files:
     # Takes a long time to process so leaving disabled unless needed again
     #item_radarr_tag: universe,<<key>>
     #item_sonarr_tag: universe,<<key>>
-    imdb_list_gunn_dcu: https://www.imdb.com/list/ls4150733000
-    append_data:
-      gunn_dcu: "Gunn's DC Universe"
+    title_override:
+      dcu: "Gunn's DC Universe"
+    delete_collections_named_dcu: DC Universe
     exclude:
       - marvel       # In Association with Marvel, just don't want it
       - trek         # Star Trek, just don't want it
@@ -411,9 +411,14 @@ shared_collection_files:
     append_data:
       "76479": The Boys
     append_addons:
+      535313:         # Godzilla (MonsterVerse)
+        - 1539140         # Godzilla x Kong
       76479:          # The Boys
         - 205715          # Gen V
         - 152483          # The Boys Presents: Diabolical
+    # Keep the Plex title stable if TMDB renames the reboot collection again.
+    key_name_override:
+      "1826734": Evil Dead (Reboot)
     movie_422837:   # Blade Runner
       - 475946          # Blackout 2022
       - 473072          # 2036 Nexus Dawn
