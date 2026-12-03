@@ -3518,24 +3518,32 @@ metadata:
     release_year: '1983'
     url_poster: https://theposterdb.com/api/assets/742087
     tpdb_search: https://theposterdb.com/search?term=The+Evil+Dead&section=movies
+    genre.sync:
+      - Horror
   765:
     label_title: Evil Dead II
     sort_title: Evil Dead 2
     release_year: '1987'
     url_poster: https://theposterdb.com/api/assets/742086
     tpdb_search: https://theposterdb.com/search?term=Evil+Dead+II&section=movies
+    genre.sync:
+      - Horror
   766:
     label_title: Army of Darkness
     sort_title: Evil Dead 3
     release_year: '1992'
     url_poster: https://theposterdb.com/api/assets/742085
     tpdb_search: https://theposterdb.com/search?term=Army+of+Darkness&section=movies
+    genre.sync:
+      - Horror
   109428:
     label_title: Evil Dead
     sort_title: Evil Dead 4
     release_year: '2013'
     url_poster: https://theposterdb.com/api/assets/742084
     tpdb_search: https://theposterdb.com/search?term=Evil+Dead&section=movies
+    genre.sync:
+      - Horror
   713704:
     label_title: Evil Dead Rise
     sort_title: Evil Dead 5
@@ -3544,7 +3552,6 @@ metadata:
     tpdb_search: https://theposterdb.com/search?term=Evil+Dead+Rise&section=movies
     genre.sync:
       - Horror
-      - Thriller
   1212763:
     label_title: Evil Dead Burn
     sort_title: Evil Dead 6
