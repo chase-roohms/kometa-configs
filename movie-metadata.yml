@@ -746,12 +746,6 @@ metadata:
     studio: Disney
     genre.sync:
       - Animation
-  766:
-    label_title: Army of Darkness
-    sort_title: Army of Darkness
-    release_year: '1992'
-    url_poster: https://theposterdb.com/api/assets/742085
-    tpdb_search: https://theposterdb.com/search?term=Army+of+Darkness&section=movies
   256274:
     label_title: As Above, So Below
     sort_title: As Above So Below
@@ -3520,39 +3514,45 @@ metadata:
       - Science Fiction
   764:
     label_title: The Evil Dead
-    sort_title: Evil Dead
+    sort_title: Evil Dead 1
     release_year: '1983'
     url_poster: https://theposterdb.com/api/assets/742087
     tpdb_search: https://theposterdb.com/search?term=The+Evil+Dead&section=movies
-  109428:
-    label_title: Evil Dead
-    sort_title: Evil Dead
-    release_year: '2013'
-    url_poster: https://theposterdb.com/api/assets/742084
-    tpdb_search: https://theposterdb.com/search?term=Evil+Dead&section=movies
-  1212763:
-    label_title: Evil Dead Burn
-    sort_title: Evil Dead Burn
-    release_year: '2026'
-    url_poster: https://theposterdb.com/api/assets/742082
-    tpdb_search: https://theposterdb.com/search?term=Evil+Dead+Burn&section=movies
-    genre.sync:
-      - Horror
   765:
     label_title: Evil Dead II
-    sort_title: Evil Dead II
+    sort_title: Evil Dead 2
     release_year: '1987'
     url_poster: https://theposterdb.com/api/assets/742086
     tpdb_search: https://theposterdb.com/search?term=Evil+Dead+II&section=movies
+  766:
+    label_title: Army of Darkness
+    sort_title: Evil Dead 3
+    release_year: '1992'
+    url_poster: https://theposterdb.com/api/assets/742085
+    tpdb_search: https://theposterdb.com/search?term=Army+of+Darkness&section=movies
+  109428:
+    label_title: Evil Dead
+    sort_title: Evil Dead 4
+    release_year: '2013'
+    url_poster: https://theposterdb.com/api/assets/742084
+    tpdb_search: https://theposterdb.com/search?term=Evil+Dead&section=movies
   713704:
     label_title: Evil Dead Rise
-    sort_title: Evil Dead Rise
+    sort_title: Evil Dead 5
     release_year: '2023'
     url_poster: https://theposterdb.com/api/assets/742083
     tpdb_search: https://theposterdb.com/search?term=Evil+Dead+Rise&section=movies
     genre.sync:
       - Horror
       - Thriller
+  1212763:
+    label_title: Evil Dead Burn
+    sort_title: Evil Dead 6
+    release_year: '2026'
+    url_poster: https://theposterdb.com/api/assets/742082
+    tpdb_search: https://theposterdb.com/search?term=Evil+Dead+Burn&section=movies
+    genre.sync:
+      - Horror
   264660:
     label_title: Ex Machina
     sort_title: Ex Machina
