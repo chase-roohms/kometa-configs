@@ -411,6 +411,8 @@ shared_collection_files:
     append_data:
       "76479": The Boys
     append_addons:
+      535313:         # Godzilla (MonsterVerse)
+        - 1539140         # Godzilla x Kong
       76479:          # The Boys
         - 205715          # Gen V
         - 152483          # The Boys Presents: Diabolical
