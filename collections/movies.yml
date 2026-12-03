@@ -10,6 +10,18 @@ templates:
     minimum_items: 1
 
 collections:
+  Godzilla Universe:
+    summary: Godzilla's feature films, from Toho's 1954 original through the Japanese and American series.
+    sort_title: '!040_Godzilla Universe'
+    collection_order: release
+    sync_mode: sync
+    imdb_list: https://www.imdb.com/list/ls4112885374/  # IMDb Editors' definitive list
+    imdb_id:
+      - tt0197521   # Godzilla, King of the Monsters! (1956 U.S. cut)
+      - tt0056142   # King Kong vs. Godzilla (1963 U.S. cut)
+      - tt1543211   # Godzilla (1977 Italian cut)
+      - tt0087344   # Godzilla 1985 (U.S. cut)
+      - tt32561550  # Godzilla x Kong: Supernova
   neonvariant:
     template:
       name: Radarr
