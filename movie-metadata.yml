@@ -6830,6 +6830,14 @@ metadata:
     genre.sync:
       - Action
       - Drama
+  193893:
+    label_title: "Let's Be Cops"
+    sort_title: "Let's Be Cops"
+    release_year: '2014'
+    url_poster: ''
+    tpdb_search: "https://theposterdb.com/search?term=Let's+Be+Cops&section=movies"
+    genre.sync:
+      - Comedy
   244566:
     label_title: Life After Beth
     sort_title: Life After Beth
