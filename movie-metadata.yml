@@ -1921,6 +1921,15 @@ metadata:
     tpdb_search: https://theposterdb.com/search?term=Challengers&section=movies
     genre.sync:
       - Drama
+  1323475:
+    label_title: Champagne Problems
+    sort_title: Champagne Problems
+    release_year: '2025'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=Champagne+Problems&section=movies
+    genre.sync:
+      - Comedy
+      - Romance
   117314:
     label_title: "It's an Adventure, Charlie Brown"
     sort_title: Charlie Brown Adventure
