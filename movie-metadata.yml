@@ -311,7 +311,7 @@ metadata:
     label_title: Airplane!
     sort_title: Airplane!
     release_year: '1980'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/226466
     tpdb_search: https://theposterdb.com/search?term=Airplane!&section=movies
     genre.sync:
       - Comedy
@@ -1925,11 +1925,11 @@ metadata:
     label_title: Champagne Problems
     sort_title: Champagne Problems
     release_year: '2025'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/670323
     tpdb_search: https://theposterdb.com/search?term=Champagne+Problems&section=movies
     genre.sync:
       - Comedy
-      - Romance
+      - Drama
   117314:
     label_title: "It's an Adventure, Charlie Brown"
     sort_title: Charlie Brown Adventure
@@ -6851,7 +6851,7 @@ metadata:
     label_title: "Let's Be Cops"
     sort_title: "Let's Be Cops"
     release_year: '2014'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/45357
     tpdb_search: "https://theposterdb.com/search?term=Let's+Be+Cops&section=movies"
     genre.sync:
       - Comedy
@@ -12174,7 +12174,7 @@ metadata:
     label_title: Tommy Boy
     sort_title: Tommy Boy
     release_year: '1995'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/523446
     tpdb_search: https://theposterdb.com/search?term=Tommy+Boy&section=movies
     genre.sync:
       - Comedy
@@ -12616,7 +12616,7 @@ metadata:
     label_title: "Trust Me, I'm a Doctor"
     sort_title: "Trust Me, I'm a Doctor"
     release_year: '2026'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/772303
     tpdb_search: "https://theposterdb.com/search?term=Trust+Me,+I'm+a+Doctor&section=movies"
     genre.sync:
       - Comedy
