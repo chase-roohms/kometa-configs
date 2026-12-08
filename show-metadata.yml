@@ -2621,19 +2621,6 @@ metadata:
     seasons:
       1:
         url_poster: https://theposterdb.com/api/assets/622382
-  405535:
-    label_title: Interview With The Vampire
-    sort_title: Interview With The Vampire
-    release_year: '2022'
-    url_poster: ''
-    tpdb_search: https://theposterdb.com/search?term=Interview+With+The+Vampire&section=shows
-    genre.sync:
-      - Drama
-      - Fantasy
-      - Horror
-    seasons:
-      2:
-        url_poster: ''
   368207:
     label_title: Invincible
     sort_title: Invincible
@@ -6491,7 +6478,6 @@ metadata:
     tpdb_search: https://theposterdb.com/search?term=The+Vampire+Lestat:+After+Dark&section=shows
     genre.sync:
       - Drama
-      - Talk Show
     seasons:
       1:
         url_poster: ''
