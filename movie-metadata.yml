@@ -13191,6 +13191,16 @@ metadata:
     studio: DreamWorks Animation
     genre.sync:
       - Animation
+  791523:
+    label_title: Wildwood
+    sort_title: Wildwood
+    release_year: '2026'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=Wildwood&section=movies
+    genre.sync:
+      - Adventure
+      - Animation
+      - Fantasy
   980078:
     label_title: 'Winnie the Pooh: Blood and Honey'
     sort_title: Winnie the Pooh - Blood and Honey 1
