@@ -6595,7 +6595,7 @@ metadata:
     label_title: Klara and the Sun
     sort_title: Klara and the Sun
     release_year: '2026'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/725887
     tpdb_search: https://theposterdb.com/search?term=Klara+and+the+Sun&section=movies
     genre.sync:
       - Drama
