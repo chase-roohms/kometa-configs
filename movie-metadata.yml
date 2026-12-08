@@ -6591,6 +6591,15 @@ metadata:
     genre.sync:
       - Action
       - War
+  858035:
+    label_title: Klara and the Sun
+    sort_title: Klara and the Sun
+    release_year: '2026'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=Klara+and+the+Sun&section=movies
+    genre.sync:
+      - Drama
+      - Science Fiction
   546554:
     label_title: Knives Out
     sort_title: Knives Out 1
