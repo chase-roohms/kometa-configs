@@ -13195,10 +13195,9 @@ metadata:
     label_title: Wildwood
     sort_title: Wildwood
     release_year: '2026'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/751859
     tpdb_search: https://theposterdb.com/search?term=Wildwood&section=movies
     genre.sync:
-      - Adventure
       - Animation
       - Fantasy
   980078:
