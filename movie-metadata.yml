@@ -828,15 +828,6 @@ metadata:
     genre.sync:
       - Action
       - Science Fiction
-  1003596:
-    label_title: 'Avengers: Doomsday'
-    sort_title: 'Avengers: Doomsday'
-    release_year: '2026'
-    url_poster: https://theposterdb.com/api/assets/773791
-    tpdb_search: https://theposterdb.com/search?term=Avengers:+Doomsday&section=movies
-    studio: Marvel Studios
-    genre.sync:
-      - Superhero
   24428:
     label_title: The Avengers
     sort_title: Avenvers 1
@@ -870,6 +861,15 @@ metadata:
     release_year: '2019'
     url_poster: https://theposterdb.com/api/assets/675460
     tpdb_search: https://theposterdb.com/search?term=Avengers:+Endgame&section=movies
+    studio: Marvel Studios
+    genre.sync:
+      - Superhero
+  1003596:
+    label_title: 'Avengers: Doomsday'
+    sort_title: Avengers 5
+    release_year: '2026'
+    url_poster: https://theposterdb.com/api/assets/773791
+    tpdb_search: https://theposterdb.com/search?term=Avengers:+Doomsday&section=movies
     studio: Marvel Studios
     genre.sync:
       - Superhero
