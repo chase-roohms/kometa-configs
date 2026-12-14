@@ -1120,6 +1120,16 @@ metadata:
     genre.sync:
       - Animation
       - Superhero
+  1389765:
+    label_title: 'Batman: Knightfall Part 2: Knightquest'
+    sort_title: 'Batman: Knightfall Part 2: Knightquest'
+    release_year: '2026'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=Batman:+Knightfall+Part+2:+Knightquest&section=movies
+    genre.sync:
+      - Action
+      - Adventure
+      - Animation
   3176:
     label_title: Battle Royale
     sort_title: Battle Royale
