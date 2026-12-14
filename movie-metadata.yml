@@ -802,12 +802,10 @@ metadata:
     label_title: Attraction
     sort_title: Attraction
     release_year: '2017'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/55643
     tpdb_search: https://theposterdb.com/search?term=Attraction&section=movies
     genre.sync:
-      - Adventure
-      - Drama
-      - Romance
+      - Action
       - Science Fiction
   19995:
     label_title: Avatar
