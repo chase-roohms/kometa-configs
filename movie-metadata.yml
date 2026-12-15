@@ -12971,6 +12971,15 @@ metadata:
     tpdb_search: https://theposterdb.com/search?term=Vicious&section=movies
     genre.sync:
       - Horror
+  1379486:
+    label_title: Victorian Psycho
+    sort_title: Victorian Psycho
+    release_year: '2026'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=Victorian+Psycho&section=movies
+    genre.sync:
+      - Horror
+      - Thriller
   449406:
     label_title: Vivo
     sort_title: Vivo
