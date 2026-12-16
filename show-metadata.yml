@@ -6508,6 +6508,17 @@ metadata:
         url_poster: https://theposterdb.com/api/assets/371906
       11:
         url_poster: https://theposterdb.com/api/assets/371895
+  237831:
+    label_title: Veep
+    sort_title: Veep
+    release_year: '2012'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=Veep&section=shows
+    genre.sync:
+      - Comedy
+    seasons:
+      1:
+        url_poster: ''
   465542:
     label_title: The Vermilion Mask
     sort_title: Vermilion Mask
