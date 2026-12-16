@@ -1113,7 +1113,7 @@ metadata:
       - Superhero
   1560520:
     label_title: 'Batman: Knightfall Part 1: Knightfall'
-    sort_title: 'Batman: Knightfall Part 1: Knightfall'
+    sort_title: Batman Knightfall  1
     release_year: '2026'
     url_poster: https://theposterdb.com/api/assets/740957
     tpdb_search: https://theposterdb.com/search?term=Batman:+Knightfall+Part+1:+Knightfall&section=movies
@@ -1122,14 +1122,13 @@ metadata:
       - Superhero
   1389765:
     label_title: 'Batman: Knightfall Part 2: Knightquest'
-    sort_title: 'Batman: Knightfall Part 2: Knightquest'
+    sort_title: Batman Knightfall 2
     release_year: '2026'
     url_poster: ''
     tpdb_search: https://theposterdb.com/search?term=Batman:+Knightfall+Part+2:+Knightquest&section=movies
     genre.sync:
-      - Action
-      - Adventure
       - Animation
+      - Superhero
   3176:
     label_title: Battle Royale
     sort_title: Battle Royale
@@ -10241,11 +10240,10 @@ metadata:
     label_title: The Right Stuff
     sort_title: Right Stuff
     release_year: '1983'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/103730
     tpdb_search: https://theposterdb.com/search?term=The+Right+Stuff&section=movies
     genre.sync:
       - Drama
-      - History
   1306368:
     label_title: The Rip
     sort_title: Rip
@@ -12975,7 +12973,7 @@ metadata:
     label_title: Victorian Psycho
     sort_title: Victorian Psycho
     release_year: '2026'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/746904
     tpdb_search: https://theposterdb.com/search?term=Victorian+Psycho&section=movies
     genre.sync:
       - Horror
