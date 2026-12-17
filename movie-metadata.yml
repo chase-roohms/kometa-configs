@@ -10064,12 +10064,10 @@ metadata:
     label_title: 'Ramayana: Rise of a Legend'
     sort_title: 'Ramayana: Rise of a Legend'
     release_year: '2026'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/774670
     tpdb_search: https://theposterdb.com/search?term=Ramayana:+Rise+of+a+Legend&section=movies
     genre.sync:
       - Action
-      - Adventure
-      - Drama
       - Fantasy
   2062:
     label_title: Ratatouille
