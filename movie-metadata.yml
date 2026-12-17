@@ -5716,6 +5716,15 @@ metadata:
     genre.sync:
       - Comedy
       - Science Fiction
+  1286656:
+    label_title: I Play Rocky
+    sort_title: I Play Rocky
+    release_year: '2026'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=I+Play+Rocky&section=movies
+    genre.sync:
+      - Drama
+      - History
   858017:
     label_title: I Saw the TV Glow
     sort_title: I Saw the TV Glow
