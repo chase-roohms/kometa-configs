@@ -3251,7 +3251,7 @@ metadata:
     label_title: Dune
     sort_title: Dune 1
     release_year: '2021'
-    url_poster: https://theposterdb.com/api/assets/478770
+    url_poster: https://theposterdb.com/api/assets/775171
     tpdb_search: https://theposterdb.com/search?term=Dune&section=movies
     genre.sync:
       - Science Fiction
@@ -3259,8 +3259,16 @@ metadata:
     label_title: 'Dune: Part Two'
     sort_title: Dune 2
     release_year: '2024'
-    url_poster: https://theposterdb.com/api/assets/478769
+    url_poster: https://theposterdb.com/api/assets/775170
     tpdb_search: https://theposterdb.com/search?term=Dune:+Part+Two&section=movies
+    genre.sync:
+      - Science Fiction
+  1170608:
+    label_title: 'Dune: Part Three'
+    sort_title: Dune 3
+    release_year: '2026'
+    url_poster: https://theposterdb.com/api/assets/775169
+    tpdb_search: https://theposterdb.com/search?term=Dune:+Part+Three&section=movies
     genre.sync:
       - Science Fiction
   493529:
