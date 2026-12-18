@@ -8821,6 +8821,16 @@ metadata:
     genre.sync:
       - Comedy
       - Drama
+  1458099:
+    label_title: The Only Living Pickpocket in New York
+    sort_title: Only Living Pickpocket in New York
+    release_year: '2026'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=The+Only+Living+Pickpocket+in+New+York&section=movies
+    genre.sync:
+      - Crime
+      - Drama
+      - Thriller
   508439:
     label_title: Onward
     sort_title: Onward
