@@ -10562,6 +10562,16 @@ metadata:
       - Comedy
       - Family
       - Fantasy
+  13767:
+    label_title: 'The Santa Clause 3: The Escape Clause'
+    sort_title: 'Santa Clause 3: The Escape Clause'
+    release_year: '2006'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=The+Santa+Clause+3:+The+Escape+Clause&section=movies
+    genre.sync:
+      - Adventure
+      - Comedy
+      - Family
   518496:
     label_title: Sauvage
     sort_title: Sauvage
