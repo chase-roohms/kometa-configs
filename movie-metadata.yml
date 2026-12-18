@@ -10552,6 +10552,16 @@ metadata:
       - Drama
       - Family
       - Fantasy
+  9021:
+    label_title: The Santa Clause 2
+    sort_title: Santa Clause 2
+    release_year: '2002'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=The+Santa+Clause+2&section=movies
+    genre.sync:
+      - Comedy
+      - Family
+      - Fantasy
   518496:
     label_title: Sauvage
     sort_title: Sauvage
