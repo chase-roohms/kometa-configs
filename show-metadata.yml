@@ -1477,16 +1477,15 @@ metadata:
     label_title: Dead-End Job
     sort_title: Dead-End Job
     release_year: '2026'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/776125
     tpdb_search: https://theposterdb.com/search?term=Dead-End+Job&section=shows
+    audio_language: ko-KR
     genre.sync:
-      - Fantasy
+      - Comedy
       - Horror
-      - Mystery
-      - Suspense
     seasons:
       1:
-        url_poster: ''
+        url_poster: https://theposterdb.com/api/assets/776126
   247997:
     label_title: Deadman Wonderland
     sort_title: Deadman Wonderland
@@ -2168,21 +2167,18 @@ metadata:
     label_title: Gantz
     sort_title: Gantz
     release_year: '2004'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/515529
     tpdb_search: https://theposterdb.com/search?term=Gantz&section=shows
+    audio_language: ja-JP
     genre.sync:
-      - Action
-      - Animation
       - Anime
-      - Drama
-      - Horror
-      - Mystery
-      - Science Fiction
     seasons:
+      0:
+        url_poster: https://theposterdb.com/api/assets/515530
       1:
-        url_poster: ''
+        url_poster: https://theposterdb.com/api/assets/515531
       2:
-        url_poster: ''
+        url_poster: https://theposterdb.com/api/assets/515532
   417909:
     label_title: Gen V
     sort_title: Gen V
