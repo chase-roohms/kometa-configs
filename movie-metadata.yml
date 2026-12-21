@@ -1280,12 +1280,11 @@ metadata:
     label_title: A Biltmore Christmas
     sort_title: Biltmore Christmas
     release_year: '2023'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/439492
     tpdb_search: https://theposterdb.com/search?term=A+Biltmore+Christmas&section=movies
     genre.sync:
+      - Drama
       - Fantasy
-      - Romance
-      - TV Movie
   16790:
     label_title: Bingo
     sort_title: Bingo
@@ -10126,13 +10125,10 @@ metadata:
     label_title: Ray Gunn
     sort_title: Ray Gunn
     release_year: '2026'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/749942
     tpdb_search: https://theposterdb.com/search?term=Ray+Gunn&section=movies
     genre.sync:
       - Animation
-      - Crime
-      - Mystery
-      - Science Fiction
   527774:
     label_title: Raya and the Last Dragon
     sort_title: Raya and the Last Dragon
