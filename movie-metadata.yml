@@ -1097,7 +1097,7 @@ metadata:
     label_title: 'Batman: Knightfall Part 1: Knightfall'
     sort_title: Batman Knightfall  1
     release_year: '2026'
-    url_poster: https://theposterdb.com/api/assets/740957
+    url_poster: https://theposterdb.com/api/assets/776129
     tpdb_search: https://theposterdb.com/search?term=Batman:+Knightfall+Part+1:+Knightfall&section=movies
     genre.sync:
       - Animation
@@ -1106,7 +1106,7 @@ metadata:
     label_title: 'Batman: Knightfall Part 2: Knightquest'
     sort_title: Batman Knightfall 2
     release_year: '2026'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/776128
     tpdb_search: https://theposterdb.com/search?term=Batman:+Knightfall+Part+2:+Knightquest&section=movies
     genre.sync:
       - Animation
