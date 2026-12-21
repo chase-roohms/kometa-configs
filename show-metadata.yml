@@ -2150,6 +2150,23 @@ metadata:
         url_poster: https://theposterdb.com/api/assets/225925
       8:
         url_poster: https://theposterdb.com/api/assets/225926
+  78916:
+    label_title: Gantz
+    sort_title: Gantz
+    release_year: '2004'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=Gantz&section=shows
+    genre.sync:
+      - Action
+      - Animation
+      - Anime
+      - Drama
+      - Horror
+      - Mystery
+      - Science Fiction
+    seasons:
+      1:
+        url_poster: ''
   417909:
     label_title: Gen V
     sort_title: Gen V
