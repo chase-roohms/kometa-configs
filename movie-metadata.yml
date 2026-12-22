@@ -1898,6 +1898,18 @@ metadata:
     studio: Studio Ghibli
     genre.sync:
       - Anime
+  1117898:
+    label_title: The Cat in the Hat
+    sort_title: Cat in the Hat
+    release_year: '2026'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=The+Cat+in+the+Hat&section=movies
+    genre.sync:
+      - Adventure
+      - Animation
+      - Comedy
+      - Family
+      - Fantasy
   15370:
     label_title: The Cat Returns
     sort_title: Cat Returns
