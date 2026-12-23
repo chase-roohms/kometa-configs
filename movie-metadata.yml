@@ -4294,6 +4294,16 @@ metadata:
     studio: Disney
     genre.sync:
       - Animation
+  1457866:
+    label_title: THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH
+    sort_title: FURTHER MIS-ADVENTURES OF CLIFF BOOTH
+    release_year: '2026'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=THE+FURTHER+MIS-ADVENTURES+OF+CLIFF+BOOTH&section=movies
+    genre.sync:
+      - Comedy
+      - Drama
+      - Thriller
   228150:
     label_title: Fury
     sort_title: Fury
