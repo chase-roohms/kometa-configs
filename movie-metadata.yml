@@ -3072,6 +3072,16 @@ metadata:
     genre.sync:
       - Comedy
       - Drama
+  984:
+    label_title: Dirty Harry
+    sort_title: Dirty Harry
+    release_year: '1971'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=Dirty+Harry&section=movies
+    genre.sync:
+      - Action
+      - Crime
+      - Thriller
   1275779:
     label_title: Disclosure Day
     sort_title: Disclosure Day
