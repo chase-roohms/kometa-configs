@@ -4667,6 +4667,14 @@ metadata:
     tpdb_search: "https://theposterdb.com/search?term=Gracie's+Choice&section=movies"
     genre.sync:
       - Drama
+  13223:
+    label_title: Gran Torino
+    sort_title: Gran Torino
+    release_year: '2008'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=Gran+Torino&section=movies
+    genre.sync:
+      - Drama
   490132:
     label_title: Green Book
     sort_title: Green Book
