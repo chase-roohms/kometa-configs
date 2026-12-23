@@ -3543,6 +3543,15 @@ metadata:
     tpdb_search: https://theposterdb.com/search?term=The+Equalizer+3&section=movies
     genre.sync:
       - Action
+  10734:
+    label_title: Escape from Alcatraz
+    sort_title: Escape from Alcatraz
+    release_year: '1979'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=Escape+from+Alcatraz&section=movies
+    genre.sync:
+      - Drama
+      - Thriller
   524434:
     label_title: Eternals
     sort_title: Eternals
