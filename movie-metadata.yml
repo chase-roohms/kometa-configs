@@ -3076,11 +3076,10 @@ metadata:
     label_title: Dirty Harry
     sort_title: Dirty Harry
     release_year: '1971'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/50756
     tpdb_search: https://theposterdb.com/search?term=Dirty+Harry&section=movies
     genre.sync:
       - Action
-      - Crime
       - Thriller
   1275779:
     label_title: Disclosure Day
@@ -3547,7 +3546,7 @@ metadata:
     label_title: Escape from Alcatraz
     sort_title: Escape from Alcatraz
     release_year: '1979'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/55016
     tpdb_search: https://theposterdb.com/search?term=Escape+from+Alcatraz&section=movies
     genre.sync:
       - Drama
@@ -4317,12 +4316,11 @@ metadata:
     label_title: THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH
     sort_title: FURTHER MIS-ADVENTURES OF CLIFF BOOTH
     release_year: '2026'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/764227
     tpdb_search: https://theposterdb.com/search?term=THE+FURTHER+MIS-ADVENTURES+OF+CLIFF+BOOTH&section=movies
     genre.sync:
       - Comedy
       - Drama
-      - Thriller
   228150:
     label_title: Fury
     sort_title: Fury
@@ -4690,7 +4688,7 @@ metadata:
     label_title: Gran Torino
     sort_title: Gran Torino
     release_year: '2008'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/58679
     tpdb_search: https://theposterdb.com/search?term=Gran+Torino&section=movies
     genre.sync:
       - Drama
