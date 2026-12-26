@@ -4737,6 +4737,17 @@ metadata:
     studio: Illumination
     genre.sync:
       - Animation
+  1313587:
+    label_title: GROTESQQQUE
+    sort_title: GROTESQQQUE
+    release_year: '2026'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=GROTESQQQUE&section=movies
+    genre.sync:
+      - Action
+      - Animation
+      - Drama
+      - Science Fiction
   300441:
     label_title: "Grumpy Cat's Worst Christmas Ever"
     sort_title: "Grumpy Cat's Worst Christmas Ever"
