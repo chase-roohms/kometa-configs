@@ -2352,14 +2352,14 @@ metadata:
     label_title: Harry Potter
     sort_title: Harry Potter
     release_year: '2026'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/773174
     tpdb_search: https://theposterdb.com/search?term=Harry+Potter&section=shows
     genre.sync:
       - Adventure
       - Fantasy
     seasons:
       1:
-        url_poster: ''
+        url_poster: https://theposterdb.com/api/assets/773175
   345246:
     label_title: The Haunting
     sort_title: Haunting
