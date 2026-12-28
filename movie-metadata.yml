@@ -4741,13 +4741,10 @@ metadata:
     label_title: GROTESQQQUE
     sort_title: GROTESQQQUE
     release_year: '2026'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/777505
     tpdb_search: https://theposterdb.com/search?term=GROTESQQQUE&section=movies
     genre.sync:
-      - Action
-      - Animation
-      - Drama
-      - Science Fiction
+      - Anime
   300441:
     label_title: "Grumpy Cat's Worst Christmas Ever"
     sort_title: "Grumpy Cat's Worst Christmas Ever"
@@ -5730,14 +5727,12 @@ metadata:
       - Action
   1300968:
     label_title: 'The Hunger Games: Sunrise on the Reaping'
-    sort_title: 'Hunger Games: Sunrise on the Reaping'
+    sort_title: Hunger Games 6
     release_year: '2026'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/774595
     tpdb_search: https://theposterdb.com/search?term=The+Hunger+Games:+Sunrise+on+the+Reaping&section=movies
     genre.sync:
       - Action
-      - Adventure
-      - Science Fiction
   1387382:
     label_title: Hunting Season
     sort_title: Hunting Season
