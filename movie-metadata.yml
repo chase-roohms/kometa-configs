@@ -3058,7 +3058,7 @@ metadata:
     label_title: Digger
     sort_title: Digger
     release_year: '2026'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/748006
     tpdb_search: https://theposterdb.com/search?term=Digger&section=movies
     genre.sync:
       - Comedy
