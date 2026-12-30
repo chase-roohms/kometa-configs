@@ -536,6 +536,16 @@ metadata:
     genre.sync:
       - Action
       - Fantasy
+  7457:
+    label_title: Alpha Dog
+    sort_title: Alpha Dog
+    release_year: '2006'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=Alpha+Dog&section=movies
+    genre.sync:
+      - Crime
+      - Drama
+      - Thriller
   1087891:
     label_title: The Amateur
     sort_title: Amateur
