@@ -4216,6 +4216,19 @@ metadata:
         url_poster: https://theposterdb.com/api/assets/659632
       2:
         url_poster: https://theposterdb.com/api/assets/659633
+  452853:
+    label_title: 'One Night in Idaho: The College Murders'
+    sort_title: 'One Night in Idaho: The College Murders'
+    release_year: '2025'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=One+Night+in+Idaho:+The+College+Murders&section=shows
+    genre.sync:
+      - Crime
+      - Documentary
+      - Mini-Series
+    seasons:
+      2:
+        url_poster: ''
   293088:
     label_title: One-Punch Man
     sort_title: One-Punch Man
