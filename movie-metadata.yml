@@ -8643,6 +8643,16 @@ metadata:
     tpdb_search: https://theposterdb.com/search?term=Nine+to+Five&section=movies
     genre.sync:
       - Comedy
+  1154538:
+    label_title: Nirvanna the Band the Show the Movie
+    sort_title: Nirvanna the Band the Show the Movie
+    release_year: '2026'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=Nirvanna+the+Band+the+Show+the+Movie&section=movies
+    genre.sync:
+      - Adventure
+      - Comedy
+      - Science Fiction
   740925:
     label_title: No One Gets Out Alive
     sort_title: No One Gets Out Alive
