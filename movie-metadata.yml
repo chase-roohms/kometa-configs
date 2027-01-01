@@ -540,10 +540,9 @@ metadata:
     label_title: Alpha Dog
     sort_title: Alpha Dog
     release_year: '2006'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/25012
     tpdb_search: https://theposterdb.com/search?term=Alpha+Dog&section=movies
     genre.sync:
-      - Crime
       - Drama
       - Thriller
   1087891:
@@ -4213,11 +4212,11 @@ metadata:
     label_title: Focker In-Law
     sort_title: Focker In-Law
     release_year: '2026'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/778517
     tpdb_search: https://theposterdb.com/search?term=Focker+In-Law&section=movies
     genre.sync:
       - Comedy
-      - Romance
+      - Drama
   1450527:
     label_title: Forbidden Fruits
     sort_title: Forbidden Fruits
@@ -8647,10 +8646,9 @@ metadata:
     label_title: Nirvanna the Band the Show the Movie
     sort_title: Nirvanna the Band the Show the Movie
     release_year: '2026'
-    url_poster: ''
+    url_poster: https://theposterdb.com/api/assets/738054
     tpdb_search: https://theposterdb.com/search?term=Nirvanna+the+Band+the+Show+the+Movie&section=movies
     genre.sync:
-      - Adventure
       - Comedy
       - Science Fiction
   740925:
