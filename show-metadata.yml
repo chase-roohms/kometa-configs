@@ -2320,6 +2320,21 @@ metadata:
         url_poster: https://theposterdb.com/api/assets/63074
       6:
         url_poster: https://theposterdb.com/api/assets/63075
+  486927:
+    label_title: GROTESQQQUE
+    sort_title: GROTESQQQUE
+    release_year: '2026'
+    url_poster: ''
+    tpdb_search: https://theposterdb.com/search?term=GROTESQQQUE&section=shows
+    genre.sync:
+      - Action
+      - Animation
+      - Comedy
+      - Drama
+      - Science Fiction
+    seasons:
+      1:
+        url_poster: ''
   305687:
     label_title: Hap and Leonard
     sort_title: Hap and Leonard
